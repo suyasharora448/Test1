@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RoyalExpense Pro</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ================= BODY ================= */
+body {
+  min-height: 100vh;
+
+  background: linear-gradient(rgba(2,6,23,0.85), rgba(15,23,42,0.9)),
+              url('https://images.unsplash.com/photo-1554224155-6726b3ff858f');
+  background-size: cover;
+  background-position: center;
+
+  color: white;
+}
+
+/* ================= NAVBAR ================= */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  flex-wrap: wrap;
+}
+
+.nav-right {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.nav-right a {
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+/* BUTTONS */
+.signup {
+  border: 1px solid #00ffd5;
+  color: #00ffd5;
+}
+
+.signup:hover {
+  background: #00ffd5;
+  color: black;
+}
+
+.premium {
+  background: linear-gradient(45deg, gold, orange);
+  color: black;
+}
+
+.premium:hover {
+  transform: scale(1.05);
+}
+
+/* ================= HERO ================= */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+}
+
+.hero p {
+  margin: 15px 0;
+  color: #ddd;
+}
+
+/* BUTTON */
+.tracker {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+
+  background: linear-gradient(270deg, #00ffd5, #00aaff, #00ffd5);
+  background-size: 200% 200%;
+  transition: 0.4s;
+}
+
+.tracker:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 20px rgba(0,255,213,0.8);
+  animation: gradientMove 3s infinite;
+}
+
+
+/* ================= FEATURES ================= */
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+/* CARD */
+.card {
+  width: 280px;
+  padding: 20px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card img {
+  width: 80px;
+  margin-bottom: 10px;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* ================= FOOTER ================= */
+footer {
+  text-align: center;
+  padding: 20px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* TABLET */
+@media (max-width: 768px) {
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .features {
+    justify-content: center;
+  }
+
+  .card {
+    width: 45%;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 500px) {
+
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero {
+    padding: 50px 15px;
+  }
+
+  .hero h1 {
+    font-size: 24px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  /* 🔥 MAIN FIX */
+  .features {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 100%; /* FULL WIDTH */
+    max-width: 320px;
+  }
+
+  .tracker {
+    width: 100%;
+    max-width: 250px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h2>💎 RoyalExpense</h2>
+
+  <div class="nav-right">
+    <a href="auth.html" class="signup">Sign Up</a>
+    <a href="premium.html" class="premium">Go Premium</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Manage Your Money Like Royalty 👑</h1>
+  <p>Track, analyze and control your finances with style.</p>
+
+  <a href="tracker.html" class="tracker">Start Tracking</a>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/2721/2721291.png">
+    <h3>📊 Smart Analytics</h3>
+    <p>Understand your spending patterns.</p>
+  </div>
+
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/3094/3094837.png">
+    <h3>⚡ Fast Tracking</h3>
+    <p>Add expenses instantly.</p>
+  </div>
+
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/3064/3064197.png">
+    <h3>🔒 Secure Data</h3>
+    <p>Your data stays protected.</p>
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 RoyalExpense | Built by Suyash 🚀</p>
+</footer>
+
+</body>
+</html>
